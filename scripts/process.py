@@ -1,6 +1,7 @@
 #!/usr/bin/python
 
 import os
+import re
 import csv
 import zipfile
 import requests
@@ -10,6 +11,7 @@ import pandas as pd
 from bs4 import BeautifulSoup
 
 zip_file_path = "archive/hist_budget.zip"
+HEADERS = {"User-Agent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"}
 
 
 def retrieve_zip():
@@ -17,7 +19,7 @@ def retrieve_zip():
     Downloades zip data to archive directory
     """
     origin = "https://www.whitehouse.gov/omb/budget/historical-tables/"
-    response = requests.get(origin, timeout=60)
+    response = requests.get(origin, headers=HEADERS, timeout=60)
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     zip_url = None
@@ -25,11 +27,8 @@ def retrieve_zip():
         href = link.get("href")
         if not isinstance(href, str):
             continue
-        if (
-            href.endswith(".zip")
-            and "hist" in href.lower()
-            and "budget" in href.lower()
-        ):
+        # e.g. .../wp-content/uploads/2026/04/hist_fy2027.zip
+        if href.lower().endswith(".zip") and "hist" in href.lower().rsplit("/", 1)[-1]:
             zip_url = href
             break
 
@@ -39,7 +38,7 @@ def retrieve_zip():
     if zip_url.startswith("/"):
         zip_url = f"https://www.whitehouse.gov{zip_url}"
 
-    download = requests.get(zip_url, timeout=120)
+    download = requests.get(zip_url, headers=HEADERS, timeout=120)
     download.raise_for_status()
     with open(zip_file_path, "wb") as f:
         f.write(download.content)
@@ -48,7 +47,7 @@ def retrieve_zip():
         # Iterate through the files in the zip
         for file in zip_ref.namelist():
             # Check if the file is 'hist05z2.xlsx' or 'hist05z4.xlsx'
-            if file.endswith("hist05z2.xlsx"):
+            if re.search(r"hist05z2(_fy\d+)?\.xlsx$", file):
                 # Extract and rename to 'budget.xlsx'
                 zip_ref.extract(file, "archive")
                 os.rename(
@@ -57,7 +56,7 @@ def retrieve_zip():
                 )
                 print(f"Extracted and renamed: {file} to budget.xlsx")
 
-            elif file.endswith("hist05z4.xlsx"):
+            elif re.search(r"hist05z4(_fy\d+)?\.xlsx$", file):
                 # Extract and rename to 'discretionary-budget.xlsx'
                 zip_ref.extract(file, "archive")
                 os.rename(
@@ -74,7 +73,8 @@ def update_gdp():
     source = (
         "https://raw.githubusercontent.com/datasets/gdp/refs/heads/main/data/gdp.csv"
     )
-    response = requests.get(source)
+    response = requests.get(source, headers=HEADERS, timeout=60)
+    response.raise_for_status()
     with open("archive/gdp.csv", "w") as f:
         f.write(response.text)
 

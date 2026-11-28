@@ -47,12 +47,14 @@ Legislative Branch,2020,5376.0
 Legislative Branch,2021,6062.0
 Legislative Branch,2022,6315.0
 Legislative Branch,2023,7155.0
-Legislative Branch,2024,7131.0
-Legislative Branch,2025,7570.0
-Legislative Branch,2026,7737.0
-Legislative Branch,2027,7914.0
-Legislative Branch,2028,8084.0
-Legislative Branch,2029,8269.0
+Legislative Branch,2024,7020.0
+Legislative Branch,2025,7024.0
+Legislative Branch,2026,7477.0
+Legislative Branch,2027,8763.0
+Legislative Branch,2028,8126.0
+Legislative Branch,2029,8123.0
+Legislative Branch,2030,8119.0
+Legislative Branch,2031,8118.0
 Judicial Branch,1976,346.0
 Judicial Branch,1977,431.0
 Judicial Branch,1978,459.0
@@ -101,12 +103,14 @@ Judicial Branch,2020,8413.0
 Judicial Branch,2021,8664.0
 Judicial Branch,2022,8965.0
 Judicial Branch,2023,9580.0
-Judicial Branch,2024,9462.0
-Judicial Branch,2025,10454.0
-Judicial Branch,2026,10611.0
-Judicial Branch,2027,10841.0
-Judicial Branch,2028,11072.0
-Judicial Branch,2029,11310.0
+Judicial Branch,2024,9697.0
+Judicial Branch,2025,9763.0
+Judicial Branch,2026,10399.0
+Judicial Branch,2027,10805.0
+Judicial Branch,2028,10808.0
+Judicial Branch,2029,10838.0
+Judicial Branch,2030,10867.0
+Judicial Branch,2031,10893.0
 Department of Agriculture,1976,20690.0
 Department of Agriculture,1977,21841.0
 Department of Agriculture,1978,26659.0
@@ -155,12 +159,14 @@ Department of Agriculture,2020,235204.0
 Department of Agriculture,2021,275050.0
 Department of Agriculture,2022,293537.0
 Department of Agriculture,2023,290999.0
-Department of Agriculture,2024,219459.0
-Department of Agriculture,2025,223002.0
-Department of Agriculture,2026,232711.0
-Department of Agriculture,2027,229882.0
-Department of Agriculture,2028,234917.0
-Department of Agriculture,2029,239274.0
+Department of Agriculture,2024,214813.0
+Department of Agriculture,2025,272842.0
+Department of Agriculture,2026,216554.0
+Department of Agriculture,2027,206438.0
+Department of Agriculture,2028,198459.0
+Department of Agriculture,2029,199749.0
+Department of Agriculture,2030,195060.0
+Department of Agriculture,2031,198272.0
 Department of Commerce,1976,1732.0
 Department of Commerce,1977,7814.0
 Department of Commerce,1978,1892.0
@@ -209,12 +215,14 @@ Department of Commerce,2020,17388.0
 Department of Commerce,2021,14297.0
 Department of Commerce,2022,84861.0
 Department of Commerce,2023,44970.0
-Department of Commerce,2024,19002.0
-Department of Commerce,2025,11000.0
-Department of Commerce,2026,21808.0
-Department of Commerce,2027,15482.0
-Department of Commerce,2028,13708.0
-Department of Commerce,2029,16496.0
+Department of Commerce,2024,6316.0
+Department of Commerce,2025,9924.0
+Department of Commerce,2026,18651.0
+Department of Commerce,2027,7430.0
+Department of Commerce,2028,10229.0
+Department of Commerce,2029,10238.0
+Department of Commerce,2030,10246.0
+Department of Commerce,2031,10252.0
 Department of Defense--Military Programs,1976,95503.0
 Department of Defense--Military Programs,1977,107906.0
 Department of Defense--Military Programs,1978,114531.0
@@ -258,17 +266,19 @@ Department of Defense--Military Programs,2015,570843.0
 Department of Defense--Military Programs,2016,595715.0
 Department of Defense--Military Programs,2017,626231.0
 Department of Defense--Military Programs,2018,694617.0
-Department of Defense--Military Programs,2019,712274.0
-Department of Defense--Military Programs,2020,738739.0
+Department of Defense--Military Programs,2019,712273.0
+Department of Defense--Military Programs,2020,738740.0
 Department of Defense--Military Programs,2021,719495.0
-Department of Defense--Military Programs,2022,795548.0
+Department of Defense--Military Programs,2022,795545.0
 Department of Defense--Military Programs,2023,874357.0
-Department of Defense--Military Programs,2024,895287.0
-Department of Defense--Military Programs,2025,872170.0
-Department of Defense--Military Programs,2026,899837.0
-Department of Defense--Military Programs,2027,918107.0
-Department of Defense--Military Programs,2028,936994.0
-Department of Defense--Military Programs,2029,956624.0
+Department of Defense--Military Programs,2024,940294.0
+Department of Defense--Military Programs,2025,1051776.0
+Department of Defense--Military Programs,2026,881747.0
+Department of Defense--Military Programs,2027,1481318.0
+Department of Defense--Military Programs,2028,1261324.0
+Department of Defense--Military Programs,2029,1267446.0
+Department of Defense--Military Programs,2030,1306295.0
+Department of Defense--Military Programs,2031,1330472.0
 Department of Education,1976,9314.0
 Department of Education,1977,10568.0
 Department of Education,1978,11625.0
@@ -317,12 +327,14 @@ Department of Education,2020,230750.0
 Department of Education,2021,469465.0
 Department of Education,2022,565388.0
 Department of Education,2023,-100326.0
-Department of Education,2024,196388.0
-Department of Education,2025,278488.0
-Department of Education,2026,141114.0
-Department of Education,2027,145032.0
-Department of Education,2028,152682.0
-Department of Education,2029,158551.0
+Department of Education,2024,212732.0
+Department of Education,2025,10087.0
+Department of Education,2026,67776.0
+Department of Education,2027,111415.0
+Department of Education,2028,108682.0
+Department of Education,2029,106738.0
+Department of Education,2030,105000.0
+Department of Education,2031,103514.0
 Department of Energy,1976,4970.0
 Department of Energy,1977,7021.0
 Department of Energy,1978,10467.0
@@ -371,12 +383,14 @@ Department of Energy,2020,35891.0
 Department of Energy,2021,36626.0
 Department of Energy,2022,91689.0
 Department of Energy,2023,48631.0
-Department of Energy,2024,59226.0
-Department of Energy,2025,60911.0
-Department of Energy,2026,60168.0
-Department of Energy,2027,52326.0
-Department of Energy,2028,51605.0
-Department of Energy,2029,52785.0
+Department of Energy,2024,57937.0
+Department of Energy,2025,51725.0
+Department of Energy,2026,56443.0
+Department of Energy,2027,34698.0
+Department of Energy,2028,51216.0
+Department of Energy,2029,52182.0
+Department of Energy,2030,52924.0
+Department of Energy,2031,53853.0
 Department of Health and Human Services,1976,40368.0
 Department of Health and Human Services,1977,47035.0
 Department of Health and Human Services,1978,51891.0
@@ -425,12 +439,14 @@ Department of Health and Human Services,2020,1721365.0
 Department of Health and Human Services,2021,1675810.0
 Department of Health and Human Services,2022,1635325.0
 Department of Health and Human Services,2023,1799739.0
-Department of Health and Human Services,2024,1700979.0
-Department of Health and Human Services,2025,1834264.0
-Department of Health and Human Services,2026,1955244.0
-Department of Health and Human Services,2027,2096149.0
-Department of Health and Human Services,2028,2310591.0
-Department of Health and Human Services,2029,2335505.0
+Department of Health and Human Services,2024,1737583.0
+Department of Health and Human Services,2025,1908495.0
+Department of Health and Human Services,2026,2104213.0
+Department of Health and Human Services,2027,2194691.0
+Department of Health and Human Services,2028,2374081.0
+Department of Health and Human Services,2029,2388394.0
+Department of Health and Human Services,2030,2587248.0
+Department of Health and Human Services,2031,2722960.0
 Department of Homeland Security,1976,2423.0
 Department of Homeland Security,1977,2881.0
 Department of Homeland Security,1978,3314.0
@@ -477,14 +493,16 @@ Department of Homeland Security,2018,102988.0
 Department of Homeland Security,2019,61407.0
 Department of Homeland Security,2020,114212.0
 Department of Homeland Security,2021,123224.0
-Department of Homeland Security,2022,78038.0
-Department of Homeland Security,2023,86827.0
-Department of Homeland Security,2024,112260.0
-Department of Homeland Security,2025,88297.0
-Department of Homeland Security,2026,76431.0
-Department of Homeland Security,2027,76933.0
-Department of Homeland Security,2028,79781.0
-Department of Homeland Security,2029,81036.0
+Department of Homeland Security,2022,78037.0
+Department of Homeland Security,2023,86824.0
+Department of Homeland Security,2024,96750.0
+Department of Homeland Security,2025,309243.0
+Department of Homeland Security,2026,84802.0
+Department of Homeland Security,2027,88944.0
+Department of Homeland Security,2028,79677.0
+Department of Homeland Security,2029,79874.0
+Department of Homeland Security,2030,80252.0
+Department of Homeland Security,2031,80955.0
 Department of Housing and Urban Development,1976,29200.0
 Department of Housing and Urban Development,1977,33818.0
 Department of Housing and Urban Development,1978,37994.0
@@ -533,12 +551,14 @@ Department of Housing and Urban Development,2020,73755.0
 Department of Housing and Urban Development,2021,69382.0
 Department of Housing and Urban Development,2022,67751.0
 Department of Housing and Urban Development,2023,75706.0
-Department of Housing and Urban Development,2024,70204.0
-Department of Housing and Urban Development,2025,105714.0
-Department of Housing and Urban Development,2026,79908.0
-Department of Housing and Urban Development,2027,81984.0
-Department of Housing and Urban Development,2028,84137.0
-Department of Housing and Urban Development,2029,85201.0
+Department of Housing and Urban Development,2024,73718.0
+Department of Housing and Urban Development,2025,87218.0
+Department of Housing and Urban Development,2026,83839.0
+Department of Housing and Urban Development,2027,72603.0
+Department of Housing and Urban Development,2028,72903.0
+Department of Housing and Urban Development,2029,72913.0
+Department of Housing and Urban Development,2030,72922.0
+Department of Housing and Urban Development,2031,72926.0
 Department of the Interior,1976,2733.0
 Department of the Interior,1977,3741.0
 Department of the Interior,1978,4639.0
@@ -587,12 +607,14 @@ Department of the Interior,2020,19294.0
 Department of the Interior,2021,20746.0
 Department of the Interior,2022,46034.0
 Department of the Interior,2023,22715.0
-Department of the Interior,2024,21576.0
-Department of the Interior,2025,23910.0
-Department of the Interior,2026,21891.0
-Department of the Interior,2027,19753.0
-Department of the Interior,2028,19964.0
-Department of the Interior,2029,20208.0
+Department of the Interior,2024,21177.0
+Department of the Interior,2025,25643.0
+Department of the Interior,2026,18241.0
+Department of the Interior,2027,30565.0
+Department of the Interior,2028,20124.0
+Department of the Interior,2029,19907.0
+Department of the Interior,2030,19612.0
+Department of the Interior,2031,18816.0
 Department of Justice,1976,2066.0
 Department of Justice,1977,2204.0
 Department of Justice,1978,2212.0
@@ -641,12 +663,14 @@ Department of Justice,2020,37285.0
 Department of Justice,2021,38715.0
 Department of Justice,2022,41444.0
 Department of Justice,2023,50290.0
-Department of Justice,2024,44220.0
-Department of Justice,2025,45731.0
-Department of Justice,2026,48488.0
-Department of Justice,2027,49489.0
-Department of Justice,2028,50520.0
-Department of Justice,2029,51269.0
+Department of Justice,2024,42916.0
+Department of Justice,2025,54240.0
+Department of Justice,2026,45330.0
+Department of Justice,2027,48381.0
+Department of Justice,2028,49004.0
+Department of Justice,2029,49667.0
+Department of Justice,2030,48063.0
+Department of Justice,2031,47617.0
 Department of Labor,1976,22933.0
 Department of Labor,1977,31194.0
 Department of Labor,1978,16826.0
@@ -694,13 +718,15 @@ Department of Labor,2019,42260.0
 Department of Labor,2020,506621.0
 Department of Labor,2021,460053.0
 Department of Labor,2022,45436.0
-Department of Labor,2023,91854.0
-Department of Labor,2024,84893.0
-Department of Labor,2025,72966.0
-Department of Labor,2026,60618.0
-Department of Labor,2027,61742.0
-Department of Labor,2028,64500.0
-Department of Labor,2029,67939.0
+Department of Labor,2023,91872.0
+Department of Labor,2024,70094.0
+Department of Labor,2025,65260.0
+Department of Labor,2026,65806.0
+Department of Labor,2027,56208.0
+Department of Labor,2028,54229.0
+Department of Labor,2029,59169.0
+Department of Labor,2030,62732.0
+Department of Labor,2031,66092.0
 Department of State,1976,1251.0
 Department of State,1977,1530.0
 Department of State,1978,1798.0
@@ -749,12 +775,14 @@ Department of State,2020,31816.0
 Department of State,2021,36377.0
 Department of State,2022,36602.0
 Department of State,2023,34308.0
-Department of State,2024,38455.0
-Department of State,2025,32785.0
-Department of State,2026,34482.0
-Department of State,2027,35274.0
-Department of State,2028,36085.0
-Department of State,2029,36917.0
+Department of State,2024,35716.0
+Department of State,2025,30269.0
+Department of State,2026,32912.0
+Department of State,2027,24811.0
+Department of State,2028,25244.0
+Department of State,2029,25270.0
+Department of State,2030,25296.0
+Department of State,2031,25323.0
 Department of Transportation,1976,9977.0
 Department of Transportation,1977,8456.0
 Department of Transportation,1978,12611.0
@@ -803,12 +831,14 @@ Department of Transportation,2020,122026.0
 Department of Transportation,2021,157619.0
 Department of Transportation,2022,147838.0
 Department of Transportation,2023,142131.0
-Department of Transportation,2024,146848.0
-Department of Transportation,2025,145029.0
-Department of Transportation,2026,147361.0
-Department of Transportation,2027,112171.0
-Department of Transportation,2028,112789.0
-Department of Transportation,2029,113418.0
+Department of Transportation,2024,144736.0
+Department of Transportation,2025,160598.0
+Department of Transportation,2026,146570.0
+Department of Transportation,2027,109643.0
+Department of Transportation,2028,110826.0
+Department of Transportation,2029,110844.0
+Department of Transportation,2030,110863.0
+Department of Transportation,2031,110882.0
 Department of the Treasury,1976,45880.0
 Department of the Treasury,1977,49491.0
 Department of the Treasury,1978,56370.0
@@ -857,12 +887,14 @@ Department of the Treasury,2020,1635439.0
 Department of the Treasury,2021,1336293.0
 Department of the Treasury,2022,1109801.0
 Department of the Treasury,2023,1113021.0
-Department of the Treasury,2024,1313947.0
-Department of the Treasury,2025,1585285.0
-Department of the Treasury,2026,1503120.0
-Department of the Treasury,2027,1539412.0
-Department of the Treasury,2028,1619768.0
-Department of the Treasury,2029,1692830.0
+Department of the Treasury,2024,1317739.0
+Department of the Treasury,2025,1455901.0
+Department of the Treasury,2026,1501055.0
+Department of the Treasury,2027,1521377.0
+Department of the Treasury,2028,1618651.0
+Department of the Treasury,2029,1692198.0
+Department of the Treasury,2030,1761741.0
+Department of the Treasury,2031,1827800.0
 Department of Veterans Affairs,1976,19653.0
 Department of Veterans Affairs,1977,19043.0
 Department of Veterans Affairs,1978,19013.0
@@ -911,12 +943,14 @@ Department of Veterans Affairs,2020,233259.0
 Department of Veterans Affairs,2021,255439.0
 Department of Veterans Affairs,2022,269507.0
 Department of Veterans Affairs,2023,303145.0
-Department of Veterans Affairs,2024,345097.0
-Department of Veterans Affairs,2025,364258.0
-Department of Veterans Affairs,2026,396681.0
-Department of Veterans Affairs,2027,416110.0
-Department of Veterans Affairs,2028,437249.0
-Department of Veterans Affairs,2029,458527.0
+Department of Veterans Affairs,2024,325313.0
+Department of Veterans Affairs,2025,391476.0
+Department of Veterans Affairs,2026,447056.0
+Department of Veterans Affairs,2027,482505.0
+Department of Veterans Affairs,2028,525288.0
+Department of Veterans Affairs,2029,528562.0
+Department of Veterans Affairs,2030,579478.0
+Department of Veterans Affairs,2031,606302.0
 Corps of Engineers--Civil Works,1976,2177.0
 Corps of Engineers--Civil Works,1977,2479.0
 Corps of Engineers--Civil Works,1978,2781.0
@@ -965,12 +999,14 @@ Corps of Engineers--Civil Works,2020,7637.0
 Corps of Engineers--Civil Works,2021,7284.0
 Corps of Engineers--Civil Works,2022,28418.0
 Corps of Engineers--Civil Works,2023,10783.0
-Corps of Engineers--Civil Works,2024,9533.0
-Corps of Engineers--Civil Works,2025,7043.0
-Corps of Engineers--Civil Works,2026,7198.0
-Corps of Engineers--Civil Works,2027,7365.0
-Corps of Engineers--Civil Works,2028,7536.0
-Corps of Engineers--Civil Works,2029,7712.0
+Corps of Engineers--Civil Works,2024,9659.0
+Corps of Engineers--Civil Works,2025,10107.0
+Corps of Engineers--Civil Works,2026,10196.0
+Corps of Engineers--Civil Works,2027,6422.0
+Corps of Engineers--Civil Works,2028,6432.0
+Corps of Engineers--Civil Works,2029,6438.0
+Corps of Engineers--Civil Works,2030,6443.0
+Corps of Engineers--Civil Works,2031,6447.0
 Other Defense--Civil Programs,1976,7390.0
 Other Defense--Civil Programs,1977,8273.0
 Other Defense--Civil Programs,1978,9213.0
@@ -1019,12 +1055,14 @@ Other Defense--Civil Programs,2020,65421.0
 Other Defense--Civil Programs,2021,57946.0
 Other Defense--Civil Programs,2022,52251.0
 Other Defense--Civil Programs,2023,69195.0
-Other Defense--Civil Programs,2024,73027.0
-Other Defense--Civil Programs,2025,83191.0
-Other Defense--Civil Programs,2026,82816.0
-Other Defense--Civil Programs,2027,85341.0
-Other Defense--Civil Programs,2028,88257.0
-Other Defense--Civil Programs,2029,90486.0
+Other Defense--Civil Programs,2024,72275.0
+Other Defense--Civil Programs,2025,76846.0
+Other Defense--Civil Programs,2026,77170.0
+Other Defense--Civil Programs,2027,84317.0
+Other Defense--Civil Programs,2028,87220.0
+Other Defense--Civil Programs,2029,89606.0
+Other Defense--Civil Programs,2030,91566.0
+Other Defense--Civil Programs,2031,94345.0
 Environmental Protection Agency,1976,772.0
 Environmental Protection Agency,1977,2764.0
 Environmental Protection Agency,1978,5499.0
@@ -1073,12 +1111,14 @@ Environmental Protection Agency,2020,9370.0
 Environmental Protection Agency,2021,9326.0
 Environmental Protection Agency,2022,65211.0
 Environmental Protection Agency,2023,23417.0
-Environmental Protection Agency,2024,23502.0
-Environmental Protection Agency,2025,25180.0
-Environmental Protection Agency,2026,25480.0
-Environmental Protection Agency,2027,13779.0
-Environmental Protection Agency,2028,14102.0
-Environmental Protection Agency,2029,14425.0
+Environmental Protection Agency,2024,22793.0
+Environmental Protection Agency,2025,25253.0
+Environmental Protection Agency,2026,23050.0
+Environmental Protection Agency,2027,5968.0
+Environmental Protection Agency,2028,6045.0
+Environmental Protection Agency,2029,6121.0
+Environmental Protection Agency,2030,6198.0
+Environmental Protection Agency,2031,6268.0
 Executive Office of the President,1976,70.0
 Executive Office of the President,1977,79.0
 Executive Office of the President,1978,79.0
@@ -1127,12 +1167,14 @@ Executive Office of the President,2020,491.0
 Executive Office of the President,2021,638.0
 Executive Office of the President,2022,548.0
 Executive Office of the President,2023,532.0
-Executive Office of the President,2024,531.0
-Executive Office of the President,2025,573.0
-Executive Office of the President,2026,584.0
-Executive Office of the President,2027,598.0
-Executive Office of the President,2028,611.0
-Executive Office of the President,2029,627.0
+Executive Office of the President,2024,521.0
+Executive Office of the President,2025,604.0
+Executive Office of the President,2026,537.0
+Executive Office of the President,2027,553.0
+Executive Office of the President,2028,553.0
+Executive Office of the President,2029,553.0
+Executive Office of the President,2030,553.0
+Executive Office of the President,2031,553.0
 General Services Administration,1976,251.0
 General Services Administration,1977,312.0
 General Services Administration,1978,137.0
@@ -1181,12 +1223,14 @@ General Services Administration,2020,-826.0
 General Services Administration,2021,214.0
 General Services Administration,2022,6115.0
 General Services Administration,2023,103.0
-General Services Administration,2024,-657.0
-General Services Administration,2025,10653.0
-General Services Administration,2026,663.0
-General Services Administration,2027,673.0
-General Services Administration,2028,683.0
-General Services Administration,2029,695.0
+General Services Administration,2024,-873.0
+General Services Administration,2025,-2351.0
+General Services Administration,2026,-501.0
+General Services Administration,2027,10426.0
+General Services Administration,2028,451.0
+General Services Administration,2029,451.0
+General Services Administration,2030,451.0
+General Services Administration,2031,450.0
 International Assistance Programs,1976,10907.0
 International Assistance Programs,1977,5334.0
 International Assistance Programs,1978,8737.0
@@ -1231,16 +1275,18 @@ International Assistance Programs,2016,20768.0
 International Assistance Programs,2017,34262.0
 International Assistance Programs,2018,48982.0
 International Assistance Programs,2019,46272.0
-International Assistance Programs,2020,39913.0
-International Assistance Programs,2021,37531.0
-International Assistance Programs,2022,62221.0
-International Assistance Programs,2023,84078.0
-International Assistance Programs,2024,92597.0
-International Assistance Programs,2025,55360.0
-International Assistance Programs,2026,54427.0
-International Assistance Programs,2027,56105.0
-International Assistance Programs,2028,58000.0
-International Assistance Programs,2029,58729.0
+International Assistance Programs,2020,3114.0
+International Assistance Programs,2021,35775.0
+International Assistance Programs,2022,60903.0
+International Assistance Programs,2023,77820.0
+International Assistance Programs,2024,90190.0
+International Assistance Programs,2025,55739.0
+International Assistance Programs,2026,51081.0
+International Assistance Programs,2027,56226.0
+International Assistance Programs,2028,42978.0
+International Assistance Programs,2029,43929.0
+International Assistance Programs,2030,44961.0
+International Assistance Programs,2031,46087.0
 National Aeronautics and Space Administration,1976,3552.0
 National Aeronautics and Space Administration,1977,3876.0
 National Aeronautics and Space Administration,1978,4244.0
@@ -1289,12 +1335,14 @@ National Aeronautics and Space Administration,2020,22598.0
 National Aeronautics and Space Administration,2021,23269.0
 National Aeronautics and Space Administration,2022,24362.0
 National Aeronautics and Space Administration,2023,25566.0
-National Aeronautics and Space Administration,2024,25379.0
-National Aeronautics and Space Administration,2025,25393.0
-National Aeronautics and Space Administration,2026,25962.0
-National Aeronautics and Space Administration,2027,26561.0
-National Aeronautics and Space Administration,2028,27170.0
-National Aeronautics and Space Administration,2029,27797.0
+National Aeronautics and Space Administration,2024,24871.0
+National Aeronautics and Space Administration,2025,35585.0
+National Aeronautics and Space Administration,2026,24434.0
+National Aeronautics and Space Administration,2027,18824.0
+National Aeronautics and Space Administration,2028,18824.0
+National Aeronautics and Space Administration,2029,18824.0
+National Aeronautics and Space Administration,2030,18824.0
+National Aeronautics and Space Administration,2031,18824.0
 National Science Foundation,1976,717.0
 National Science Foundation,1977,783.0
 National Science Foundation,1978,868.0
@@ -1343,12 +1391,14 @@ National Science Foundation,2020,8522.0
 National Science Foundation,2021,9260.0
 National Science Foundation,2022,9045.0
 National Science Foundation,2023,10035.0
-National Science Foundation,2024,9702.0
-National Science Foundation,2025,10366.0
-National Science Foundation,2026,10618.0
-National Science Foundation,2027,10857.0
-National Science Foundation,2028,11053.0
-National Science Foundation,2029,11301.0
+National Science Foundation,2024,9227.0
+National Science Foundation,2025,9058.0
+National Science Foundation,2026,8946.0
+National Science Foundation,2027,5058.0
+National Science Foundation,2028,4118.0
+National Science Foundation,2029,4120.0
+National Science Foundation,2030,4123.0
+National Science Foundation,2031,4125.0
 Office of Personnel Management,1976,8870.0
 Office of Personnel Management,1977,10255.0
 Office of Personnel Management,1978,11631.0
@@ -1397,12 +1447,14 @@ Office of Personnel Management,2020,107368.0
 Office of Personnel Management,2021,109911.0
 Office of Personnel Management,2022,114534.0
 Office of Personnel Management,2023,123162.0
-Office of Personnel Management,2024,130301.0
-Office of Personnel Management,2025,135964.0
-Office of Personnel Management,2026,142352.0
-Office of Personnel Management,2027,148409.0
-Office of Personnel Management,2028,154540.0
-Office of Personnel Management,2029,160813.0
+Office of Personnel Management,2024,127144.0
+Office of Personnel Management,2025,131492.0
+Office of Personnel Management,2026,137948.0
+Office of Personnel Management,2027,143517.0
+Office of Personnel Management,2028,148827.0
+Office of Personnel Management,2029,154076.0
+Office of Personnel Management,2030,159431.0
+Office of Personnel Management,2031,158133.0
 Small Business Administration,1976,621.0
 Small Business Administration,1977,1068.0
 Small Business Administration,1978,3555.0
@@ -1449,14 +1501,16 @@ Small Business Administration,2018,751.0
 Small Business Administration,2019,-68.0
 Small Business Administration,2020,759559.0
 Small Business Administration,2021,208790.0
-Small Business Administration,2022,-34754.0
+Small Business Administration,2022,-34752.0
 Small Business Administration,2023,19929.0
-Small Business Administration,2024,32339.0
-Small Business Administration,2025,1461.0
-Small Business Administration,2026,1488.0
-Small Business Administration,2027,1510.0
-Small Business Administration,2028,1535.0
-Small Business Administration,2029,1558.0
+Small Business Administration,2024,32258.0
+Small Business Administration,2025,1864.0
+Small Business Administration,2026,11598.0
+Small Business Administration,2027,469.0
+Small Business Administration,2028,470.0
+Small Business Administration,2029,470.0
+Small Business Administration,2030,470.0
+Small Business Administration,2031,470.0
 Social Security Administration (On-Budget),1976,6044.0
 Social Security Administration (On-Budget),1977,6612.0
 Social Security Administration (On-Budget),1978,5991.0
@@ -1505,12 +1559,14 @@ Social Security Administration (On-Budget),2020,98650.0
 Social Security Administration (On-Budget),2021,92620.0
 Social Security Administration (On-Budget),2022,111728.0
 Social Security Administration (On-Budget),2023,112444.0
-Social Security Administration (On-Budget),2024,117436.0
-Social Security Administration (On-Budget),2025,128456.0
-Social Security Administration (On-Budget),2026,150662.0
-Social Security Administration (On-Budget),2027,170081.0
-Social Security Administration (On-Budget),2028,186411.0
-Social Security Administration (On-Budget),2029,190402.0
+Social Security Administration (On-Budget),2024,111817.0
+Social Security Administration (On-Budget),2025,123659.0
+Social Security Administration (On-Budget),2026,126700.0
+Social Security Administration (On-Budget),2027,140988.0
+Social Security Administration (On-Budget),2028,153382.0
+Social Security Administration (On-Budget),2029,153579.0
+Social Security Administration (On-Budget),2030,167756.0
+Social Security Administration (On-Budget),2031,176031.0
 Social Security Administration (Off-Budget),1976,74019.0
 Social Security Administration (Off-Budget),1977,84909.0
 Social Security Administration (Off-Budget),1978,93712.0
@@ -1559,12 +1615,14 @@ Social Security Administration (Off-Budget),2020,1059296.0
 Social Security Administration (Off-Budget),2021,1102482.0
 Social Security Administration (Off-Budget),2022,1185045.0
 Social Security Administration (Off-Budget),2023,1321562.0
-Social Security Administration (Off-Budget),2024,1408986.0
-Social Security Administration (Off-Budget),2025,1496812.0
-Social Security Administration (Off-Budget),2026,1578242.0
-Social Security Administration (Off-Budget),2027,1662253.0
-Social Security Administration (Off-Budget),2028,1749556.0
-Social Security Administration (Off-Budget),2029,1838192.0
+Social Security Administration (Off-Budget),2024,1418434.0
+Social Security Administration (Off-Budget),2025,1533338.0
+Social Security Administration (Off-Budget),2026,1627123.0
+Social Security Administration (Off-Budget),2027,1709905.0
+Social Security Administration (Off-Budget),2028,1797572.0
+Social Security Administration (Off-Budget),2029,1882349.0
+Social Security Administration (Off-Budget),2030,1970113.0
+Social Security Administration (Off-Budget),2031,2063676.0
 Other Independent Agencies (On-Budget),1976,17692.0
 Other Independent Agencies (On-Budget),1977,8692.0
 Other Independent Agencies (On-Budget),1978,8981.0
@@ -1613,12 +1671,14 @@ Other Independent Agencies (On-Budget),2020,31436.0
 Other Independent Agencies (On-Budget),2021,42511.0
 Other Independent Agencies (On-Budget),2022,54826.0
 Other Independent Agencies (On-Budget),2023,84394.0
-Other Independent Agencies (On-Budget),2024,90629.0
-Other Independent Agencies (On-Budget),2025,57385.0
-Other Independent Agencies (On-Budget),2026,48082.0
-Other Independent Agencies (On-Budget),2027,51745.0
-Other Independent Agencies (On-Budget),2028,-31437.0
-Other Independent Agencies (On-Budget),2029,57752.0
+Other Independent Agencies (On-Budget),2024,73658.0
+Other Independent Agencies (On-Budget),2025,36989.0
+Other Independent Agencies (On-Budget),2026,36403.0
+Other Independent Agencies (On-Budget),2027,35285.0
+Other Independent Agencies (On-Budget),2028,-36127.0
+Other Independent Agencies (On-Budget),2029,43993.0
+Other Independent Agencies (On-Budget),2030,47486.0
+Other Independent Agencies (On-Budget),2031,51655.0
 Other Independent Agencies (Off-Budget),1976,
 Other Independent Agencies (Off-Budget),1977,
 Other Independent Agencies (Off-Budget),1978,
@@ -1667,12 +1727,14 @@ Other Independent Agencies (Off-Budget),2020,267.0
 Other Independent Agencies (Off-Budget),2021,9997.0
 Other Independent Agencies (Off-Budget),2022,-83.0
 Other Independent Agencies (Off-Budget),2023,2935.0
-Other Independent Agencies (Off-Budget),2024,3266.0
-Other Independent Agencies (Off-Budget),2025,289.0
-Other Independent Agencies (Off-Budget),2026,301.0
-Other Independent Agencies (Off-Budget),2027,308.0
-Other Independent Agencies (Off-Budget),2028,315.0
-Other Independent Agencies (Off-Budget),2029,322.0
+Other Independent Agencies (Off-Budget),2024,1854.0
+Other Independent Agencies (Off-Budget),2025,-76.0
+Other Independent Agencies (Off-Budget),2026,274.0
+Other Independent Agencies (Off-Budget),2027,241.0
+Other Independent Agencies (Off-Budget),2028,241.0
+Other Independent Agencies (Off-Budget),2029,241.0
+Other Independent Agencies (Off-Budget),2030,241.0
+Other Independent Agencies (Off-Budget),2031,241.0
 Allowances,1976,
 Allowances,1977,
 Allowances,1978,
@@ -1721,12 +1783,14 @@ Allowances,2020,
 Allowances,2021,
 Allowances,2022,
 Allowances,2023,
-Allowances,2024,-23060.0
-Allowances,2025,10408.0
-Allowances,2026,-37479.0
-Allowances,2027,-40068.0
-Allowances,2028,-53129.0
-Allowances,2029,-56583.0
+Allowances,2024,
+Allowances,2025,
+Allowances,2026,-30.0
+Allowances,2027,-8199.0
+Allowances,2028,-72683.0
+Allowances,2029,-85128.0
+Allowances,2030,-97425.0
+Allowances,2031,-109509.0
 Undistributed Offsetting Receipts,1976,-22186.0
 Undistributed Offsetting Receipts,1977,-23018.0
 Undistributed Offsetting Receipts,1978,-24250.0
@@ -1775,12 +1839,14 @@ Undistributed Offsetting Receipts,2020,-241570.0
 Undistributed Offsetting Receipts,2021,-273440.0
 Undistributed Offsetting Receipts,2022,-418915.0
 Undistributed Offsetting Receipts,2023,-301080.0
-Undistributed Offsetting Receipts,2024,-329026.0
-Undistributed Offsetting Receipts,2025,-326273.0
-Undistributed Offsetting Receipts,2026,-351340.0
-Undistributed Offsetting Receipts,2027,-394550.0
-Undistributed Offsetting Receipts,2028,-375264.0
-Undistributed Offsetting Receipts,2029,-407501.0
+Undistributed Offsetting Receipts,2024,-330575.0
+Undistributed Offsetting Receipts,2025,-337815.0
+Undistributed Offsetting Receipts,2026,-358965.0
+Undistributed Offsetting Receipts,2027,-354136.0
+Undistributed Offsetting Receipts,2028,-380627.0
+Undistributed Offsetting Receipts,2029,-359562.0
+Undistributed Offsetting Receipts,2030,-367185.0
+Undistributed Offsetting Receipts,2031,-381395.0
 (On-budget),1976,-18411.0
 (On-budget),1977,-19390.0
 (On-budget),1978,-20788.0
@@ -1829,12 +1895,14 @@ Undistributed Offsetting Receipts,2029,-407501.0
 (On-budget),2021,-180297.0
 (On-budget),2022,-330348.0
 (On-budget),2023,-212894.0
-(On-budget),2024,-237686.0
-(On-budget),2025,-232985.0
-(On-budget),2026,-258505.0
-(On-budget),2027,-301000.0
-(On-budget),2028,-282479.0
-(On-budget),2029,-318219.0
+(On-budget),2024,-239856.0
+(On-budget),2025,-243419.0
+(On-budget),2026,-266280.0
+(On-budget),2027,-262631.0
+(On-budget),2028,-291122.0
+(On-budget),2029,-273900.0
+(On-budget),2030,-284499.0
+(On-budget),2031,-301929.0
 (Off-budget),1976,-3775.0
 (Off-budget),1977,-3627.0
 (Off-budget),1978,-3463.0
@@ -1883,12 +1951,14 @@ Undistributed Offsetting Receipts,2029,-407501.0
 (Off-budget),2021,-93143.0
 (Off-budget),2022,-88567.0
 (Off-budget),2023,-88186.0
-(Off-budget),2024,-91340.0
-(Off-budget),2025,-93288.0
-(Off-budget),2026,-92835.0
-(Off-budget),2027,-93550.0
-(Off-budget),2028,-92785.0
-(Off-budget),2029,-89282.0
+(Off-budget),2024,-90719.0
+(Off-budget),2025,-94396.0
+(Off-budget),2026,-92685.0
+(Off-budget),2027,-91505.0
+(Off-budget),2028,-89505.0
+(Off-budget),2029,-85662.0
+(Off-budget),2030,-82686.0
+(Off-budget),2031,-79466.0
 Total budget authority,1976,420870.0
 Total budget authority,1977,468450.0
 Total budget authority,1978,504565.0
@@ -1932,14 +2002,16 @@ Total budget authority,2015,3772698.0
 Total budget authority,2016,3972932.0
 Total budget authority,2017,4153813.0
 Total budget authority,2018,4465833.0
-Total budget authority,2019,4702504.0
-Total budget authority,2020,7734965.0
-Total budget authority,2021,7141656.0
-Total budget authority,2022,6584631.0
-Total budget authority,2023,6482157.0
-Total budget authority,2024,6948919.0
-Total budget authority,2025,7484095.0
-Total budget authority,2026,7438266.0
-Total budget authority,2027,7669568.0
-Total budget authority,2028,8064385.0
-Total budget authority,2029,8382886.0
+Total budget authority,2019,4702503.0
+Total budget authority,2020,7698167.0
+Total budget authority,2021,7139900.0
+Total budget authority,2022,6583311.0
+Total budget authority,2023,6475914.0
+Total budget authority,2024,6977804.0
+Total budget authority,2025,7601776.0
+Total budget authority,2026,7564835.0
+Total budget authority,2027,8346459.0
+Total budget authority,2028,8356547.0
+Total budget authority,2029,8642172.0
+Total budget authority,2030,9090724.0
+Total budget authority,2031,9431448.0

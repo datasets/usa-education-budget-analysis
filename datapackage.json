@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "annual", "workflow": ".github/workflows/actions.yml"},
   "title": "United States of America education budget analysis",
   "name": "usa-education-budget-analysis",
   "sources": [

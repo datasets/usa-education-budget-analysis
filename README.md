@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/usa-education-budget-analysis"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-United States of America Education budget to GDP analysis
+The US Department of Education's budget stayed under 1% of GDP every year from 1976 to 2019, then jumped to about 2% in 2021 and 2022 before turning negative in 2023. Yearly budget of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP; the latest figures are estimates.
 
 ## Data
 

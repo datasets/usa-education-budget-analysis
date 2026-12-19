@@ -107,13 +107,8 @@
             "axis": {
               "title": null,
               "labelAngle": 0,
-              "values": [
-                1980,
-                1990,
-                2000,
-                2010,
-                2020
-              ]
+              "labelExpr": "datum.value % 10 == 0 ? datum.value : ''",
+              "ticks": false
             }
           },
           "y": {

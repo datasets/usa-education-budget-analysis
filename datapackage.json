@@ -8,12 +8,12 @@
   "name": "usa-education-budget-analysis",
   "sources": [
     {
-      "title": "Office of Management and Budget, President’s Budget from white house official website",
-      "path": "https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/budget/fy2018/hist05z2.xls"
+      "title": "Office of Management and Budget, Historical Tables, Table 5.2: Budget Authority by Agency (latest President's Budget; FY2027 edition, 2026)",
+      "path": "https://www.whitehouse.gov/omb/budget/historical-tables/"
     },
     {
-      "title": "Country, Regional and World GDP (Gross Domestic Product), DataHub",
-      "path": "http://datahub.io/core/gdp/r/gdp.csv "
+      "title": "Country, Regional and World GDP, DataHub",
+      "path": "https://datahub.io/core/gdp"
     }
   ],
   "licenses": [
@@ -147,5 +147,5 @@
     }
   ],
   "collection": "education",
-  "description": "The US Department of Education's budget stayed under 1% of GDP every year from 1976 to 2019, then jumped to about 2% in 2021 and 2022 before turning negative in 2023. Yearly budget of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP; the latest figures are estimates."
+  "description": "The US Department of Education's budget authority stayed under 1% of GDP every year from 1976 to 2019, rose to 1.1% in 2020 and about 2% in 2021 and 2022, then turned negative in 2023. Yearly budget authority of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP, 1976 to 2025."
 }

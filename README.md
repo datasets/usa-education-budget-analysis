@@ -1,16 +1,16 @@
 <a className="gh-badge" href="https://datahub.io/core/usa-education-budget-analysis"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The US Department of Education's budget stayed under 1% of GDP every year from 1976 to 2019, then jumped to about 2% in 2021 and 2022 before turning negative in 2023. Yearly budget of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP; the latest figures are estimates.
+The US Department of Education's budget authority stayed under 1% of GDP every year from 1976 to 2019, rose to 1.1% in 2020 and about 2% in 2021 and 2022, then turned negative in 2023. Yearly budget authority of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP, 1976 to 2025.
 
 ## Data
 
-Data comes from Office of Management and Budget, President’s Budget from white house official website on  https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/budget/fy2018/hist05z2.xls
+Budget figures come from the Office of Management and Budget's [Historical Tables](https://www.whitehouse.gov/omb/budget/historical-tables/), Table 5.2 (Budget Authority by Agency), taken from the latest President's Budget each year; the current copy is the FY2027 edition (2026), which has actual figures to 2025 and estimates to 2031. Budget authority is what Congress allows an agency to commit, not what it spends in the year. A negative figure means earlier commitments were cancelled or cut, not that the Department took in money. The 2021 and 2022 jump is mostly the cost of the student loan payment pause and the 2022 loan forgiveness plan being booked; 2023 turned negative when that forgiveness cost was reversed after the Supreme Court struck the plan down.
 
-It consists of useful information about BUDGET AUTHORITY BY AGENCY in the range 1976–2022.
+GDP comes from DataHub's [GDP dataset](https://datahub.io/core/gdp) (World Bank), in current US dollars.
 
-Gross Domestic Value(GDP) comes from DataHub http://datahub.io/core/gdp/r/gdp.csv since it is regularly updated and includes all country codes.
-
-*Note that data in `data/budget.csv` starting 2017, the value is estimate value*
+- `data/data.csv`: Department of Education budget authority, US GDP (both in millions of dollars) and the ratio, for years with both figures (1976 to 2025). Budget years are federal fiscal years (October to September); GDP is by calendar year.
+- `data/budget-education.csv`: Department of Education budget authority by year, including the OMB estimates for later years.
+- `data/budget.csv`: budget authority for every agency in Table 5.2; years after the latest actual year are estimates.
 
 ## Preparation
 

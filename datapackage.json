@@ -21,6 +21,11 @@
       "name": "odc-pddl",
       "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)",
       "path": "http://opendatacommons.org/licenses/pddl/"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (GDP figures, World Bank)",
+      "path": "https://datacatalog.worldbank.org/public-licenses#cc-by"
     }
   ],
   "resources": [
@@ -51,7 +56,7 @@
           {
             "name": "RATIO",
             "type": "number",
-            "description": "education expenditure / GDP in percentage"
+            "description": "education budget authority / GDP, in percent"
           }
         ]
       }

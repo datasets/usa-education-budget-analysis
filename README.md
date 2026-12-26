@@ -4,7 +4,7 @@ The US Department of Education's budget authority stayed under 1% of GDP every y
 
 ## Data
 
-Budget figures come from the Office of Management and Budget's [Historical Tables](https://www.whitehouse.gov/omb/budget/historical-tables/), Table 5.2 (Budget Authority by Agency), taken from the latest President's Budget each year; the current copy is the FY2027 edition (2026), which has actual figures to 2025 and estimates to 2031. Budget authority is what Congress allows an agency to commit, not what it spends in the year. A negative figure means earlier commitments were cancelled or cut, not that the Department took in money. The 2021 and 2022 jump is mostly the cost of the student loan payment pause and the 2022 loan forgiveness plan being booked; 2023 turned negative when that forgiveness cost was reversed after the Supreme Court struck the plan down.
+Budget figures come from the Office of Management and Budget's [Historical Tables](https://www.whitehouse.gov/omb/budget/historical-tables/), Table 5.2 (Budget Authority by Agency), taken from the latest President's Budget each year; the current copy is the FY2027 edition (2026), which has actual figures to 2025 and estimates to 2031. Budget authority is what Congress allows an agency to commit, not what it spends in the year. A negative figure means earlier commitments were cancelled or cut, not that the Department took in money. Most of the 2021 jump was pandemic money for schools: in the same edition's Table 5.1, budget authority for elementary, secondary and vocational education went from $43 billion in 2019 to $296 billion in 2021. The 2022 jump was in higher education ($519 billion), mostly the cost of the student loan payment pause and the 2022 loan forgiveness plan being booked; 2023 turned negative when that forgiveness cost was reversed after the Supreme Court struck the plan down.
 
 GDP comes from DataHub's [GDP dataset](https://datahub.io/core/gdp) (World Bank), in current US dollars.
 
@@ -17,7 +17,7 @@ GDP comes from DataHub's [GDP dataset](https://datahub.io/core/gdp) (World Bank)
 There are several steps have been done to get final data.
 
 * We extracted budget and gdp data separately
-* We merged and added new column `RATIO` which is calculated by `education expenditure / GDP`
+* We merged and added new column `RATIO` which is calculated by `education budget authority / GDP`, in percent
 
 Process is recorded and automated in python script:
 
@@ -28,4 +28,4 @@ scripts/process.py
 
 ## License
 
-Public Domain Dedication and License (PDDL)
+Public Domain Dedication and License (PDDL). The budget figures are a work of the US federal government, in the public domain. The GDP figures are the World Bank's, licensed [CC BY 4.0](https://datacatalog.worldbank.org/public-licenses#cc-by): please credit the World Bank.

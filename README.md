@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/usa-education-budget-analysis"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-In 2023 the US Department of Education's budget was less than zero: minus $100 billion. The year before it was a record $565 billion. Yearly budget authority of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP, 1976 to 2025.
+The Supreme Court struck down student loan forgiveness in 2023, and wiping its cost off the books took the US Department of Education's budget to minus $100 billion. The year before it was a record $565 billion. Yearly budget authority of the Department of Education from the White House budget's historical tables, in dollars and as a share of GDP, 1976 to 2025.
 
 ## Data
 
